@@ -12,7 +12,9 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 9.2.1
-      - run: unzip -o 460k-menu-source.zip && gradle build --no-daemon
+      - run: |
+          if [ -f 460k-menu-source.zip ]; then unzip -o 460k-menu-source.zip; fi
+          gradle build --no-daemon
       - uses: actions/upload-artifact@v4
         with:
           name: 460k-menu
