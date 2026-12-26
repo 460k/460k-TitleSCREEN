@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "k460menu",
+  "version": "1.0.0",
+  "name": "460k's Main Menu",
+  "description": "Animated main menu",
+  "environment": "client",
+  "entrypoints": { "client": ["k460menu.MenuMod"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
